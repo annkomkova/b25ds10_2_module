@@ -1,0 +1,246 @@
+@keyframes marioWalk {
+  0% {
+    background-position: 0 0;
+  }
+  25% {
+    background-position: -68px 0;
+  }
+  50% {
+    background-position: -136px 0;
+  }
+  75% {
+    background-position: -204px 0;
+  }
+}
+@keyframes marioMove {
+  0% {
+    margin-left: -68px;
+  }
+  48% {
+    top: 0;
+  }
+  50% {
+    top: -68px;
+  }
+  52% {
+    top: 0;
+  }
+  100% {
+    margin-left: 100%;
+  }
+}
+@keyframes marioJump {
+  48% {
+    opacity: 0;
+  }
+  48.1% {
+    opacity: 1;
+  }
+  52% {
+    opacity: 1;
+  }
+  52.1% {
+    opacity: 0;
+  }
+}
+@keyframes blast {
+  /* первый ряд спрайта */
+  0% {
+    background-position: 0 0;
+    opacity: 0;
+  }
+  3% {
+    background-position: 0 0;
+    opacity: 1;
+  }
+  6% {
+    background-position: -14.746vw 0;
+  }
+  9% {
+    background-position: -29.49vw 0;
+  }
+  12% {
+    background-position: -44.238vw 0;
+  }
+  15% {
+    background-position: -58.98vw 0;
+  }
+  18% {
+    background-position: -73.73vw 0;
+  }
+  21% {
+    background-position: -88.48vw 0;
+  }
+  24% {
+    background-position: -103.223vw 0;
+  }
+  /* второй ряд */
+  27% {
+    background-position: 0 -14.746vw;
+  }
+  30% {
+    background-position: -14.746vw -14.746vw;
+  }
+  33% {
+    background-position: -29.49vw -14.746vw;
+  }
+  36% {
+    background-position: -44.238vw -14.746vw;
+  }
+  39% {
+    background-position: -58.98vw -14.746vw;
+  }
+  42% {
+    background-position: -73.73vw -14.746vw;
+  }
+  45% {
+    background-position: -88.48vw -14.746vw;
+  }
+  48% {
+    background-position: -103.223vw -14.746vw;
+  }
+  /* третий ряд */
+  51% {
+    background-position: 0 -29.49vw;
+  }
+  54% {
+    background-position: -14.746vw -29.49vw;
+  }
+  57% {
+    background-position: -29.49vw -29.49vw;
+  }
+  60% {
+    background-position: -44.238vw -29.49vw;
+  }
+  63% {
+    background-position: -58.98vw -29.49vw;
+  }
+  66% {
+    background-position: -73.73vw -29.49vw;
+  }
+  69% {
+    background-position: -88.48vw -29.49vw;
+  }
+  72% {
+    background-position: -103.223vw -29.49vw;
+  }
+  /* четвёртый ряд */
+  75% {
+    background-position: 0 -44.238vw;
+  }
+  78% {
+    background-position: -14.746vw -44.238vw;
+  }
+  81% {
+    background-position: -29.49vw -44.238vw;
+  }
+  84% {
+    background-position: -44.238vw -44.238vw;
+  }
+  87% {
+    background-position: -58.98vw -44.238vw;
+  }
+  90% {
+    background-position: -73.73vw -44.238vw;
+  }
+  93% {
+    background-position: -88.48vw -44.238vw;
+  }
+  96% {
+    background-position: -103.223vw -44.238vw;
+  }
+}
+@keyframes eyes {
+  0% {
+    background-position: -60vw 0;
+  }
+  33.3% {
+    background-position: -75vw 0;
+  }
+  66.6% {
+    background-position: -90vw 0;
+  }
+}
+@keyframes mouth {
+  0% {
+    background-position: -15vw 0;
+  }
+  33.3% {
+    background-position: -30vw 0;
+  }
+  66.6% {
+    background-position: -45vw 0;
+  }
+}
+@keyframes lettersH1 {
+  48% {
+    color: black;
+    transform: translateY(0);
+  }
+  48.1% {
+    color: red;
+  }
+  50% {
+    transform: translateY(-68px);
+  }
+  52% {
+    transform: translateY(0);
+  }
+  100% {
+    color: black;
+  }
+}
+@keyframes marquee {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+@keyframes rotate {
+  0% {
+    transform: rotate(0);
+  }
+  100% {
+    transform: rotate(360deg);
+  }
+}
+@keyframes crystal {
+  0% {
+    background-position-y: 0;
+  }
+  8% {
+    background-position-y: -46.875vw;
+  }
+  16% {
+    background-position-y: -93.75vw;
+  }
+  24% {
+    background-position-y: -140.625vw;
+  }
+  32% {
+    background-position-y: -187.5vw;
+  }
+  40% {
+    background-position-y: -234.375vw;
+  }
+  48% {
+    background-position-y: -281.25vw;
+  }
+  56% {
+    background-position-y: -328.125vw;
+  }
+  64% {
+    background-position-y: -375vw;
+  }
+  72% {
+    background-position-y: -421.825vw;
+  }
+  80% {
+    background-position-y: -468.75vw;
+  }
+  88% {
+    background-position-y: -515.625vw;
+  }
+}

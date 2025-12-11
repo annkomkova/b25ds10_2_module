@@ -1,0 +1,231 @@
+* {
+  box-sizing: border-box;
+  cursor: url('../images/cursor.svg'), default;
+}
+body {
+  background-color: #eee;
+  font-family: Arial, Helvetica, sans-serif;
+  cursor: url('../images/cursor.svg'), default;
+}
+main {
+  width: 80%;
+  margin: 0 auto;
+}
+section {
+  width: 100%;
+  background-color: #fff;
+  border-radius: 3vw;
+  overflow-x: hidden;
+  margin: 2vw 0;
+}
+h1 {
+  text-transform: uppercase;
+  font-size: 8vw;
+  text-align: center;
+  letter-spacing: 1vw;
+  font-weight: bold;
+}
+.lettersH1 {
+  animation: lettersH1 6s linear infinite;
+  display: inline-block;
+}
+#mario {
+  margin-top: 50px;
+  padding: 3vw 0;
+  /* padding-top: calc(3vw + 68px); */
+}
+.mario {
+  width: 68px;
+  height: 68px;
+  background-image: url('../images/mario-walk-n-jump-68.png');
+  animation: marioWalk 0.6s steps(1) infinite, marioMove 6s linear infinite;
+  filter: grayscale(1);
+  position: relative;
+  z-index: 2;
+}
+.mario:hover,
+.mario:hover::after {
+  filter: grayscale(0);
+}
+.mario::after {
+  content: '';
+  width: 100%;
+  height: 100%;
+  background-image: url('../images/mario-walk-n-jump-68.png');
+  background-position: -340px 0;
+  display: block;
+  opacity: 0;
+  animation: marioJump 6s linear infinite;
+}
+.blast-emoji {
+  display: flex;
+  gap: 2vw;
+}
+#blast {
+  padding: 1vw;
+  width: 17vw;
+  height: 17vw;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.blast {
+  width: 14.746vw; /* 151px / 1024px * 100 = 14.746vw*/
+  height: 14.746vw;
+  background-image: url('../images/blast-151.png');
+  background-size: 117.97vw 58.789vw;
+  animation: blast 2s steps(1) infinite paused;
+}
+.blast:hover {
+  animation-play-state: running;
+}
+#emoji {
+  width: calc(100% - 19vw);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.emoji {
+  width: 15vw;
+  height: 15vw;
+  background-image: url('../images/emoji-160.png');
+  background-size: 105vw 15vw;
+  position: relative;
+}
+.eyes,
+.mouth {
+  width: 100%;
+  height: 100%;
+  background-image: url('../images/emoji-160.png');
+  background-size: 105vw 15vw;
+  background-position: -60vw 0;
+}
+.mouth {
+  position: absolute;
+  top: 0;
+  left: 0;
+  background-position: -15vw 0;
+}
+.eyes {
+  animation: eyes 3s steps(1) infinite;
+}
+.eyes1,
+.mouth4 {
+  animation-direction: normal;
+}
+.eyes2,
+.mouth3 {
+  animation-direction: reverse;
+}
+.eyes3,
+.mouth2 {
+  animation-direction: alternate;
+}
+.eyes4,
+.mouth1 {
+  animation-direction: alternate-reverse;
+}
+.mouth {
+  animation: mouth 3s steps(1) infinite;
+}
+.emoji {
+  transition: transform 1s ease, filter 2s ease-in;
+}
+.emoji:hover {
+  transition: transform 2s ease, filter 2s ease-in;
+  filter: invert(1);
+}
+.emoji1:hover {
+  transform: rotate(360deg);
+}
+.emoji4:hover {
+  transform: rotate(-360deg);
+}
+.emoji2:hover {
+  transform: scale(0.2) rotate(-360deg);
+}
+.emoji3:hover {
+  transform: scale(0.2);
+}
+
+#marquee > div {
+  padding: 1vw 0;
+}
+.marquee1 p {
+  font-size: 2.03vw;
+  animation: marquee 16s infinite linear;
+  width: 200%;
+}
+.marquee1 p:hover {
+  animation-play-state: paused;
+}
+.marquee1 p span {
+  transition: color 3s ease;
+}
+.marquee1 p span:hover {
+  color: red;
+  transition: color 0.5s ease;
+}
+.marquee2 p {
+  font-size: 2.03vw;
+  animation: marquee 16s infinite linear reverse;
+  width: 200%;
+}
+.marquee3 p {
+  text-transform: lowercase;
+  font-size: 2.26vw;
+  animation: marquee 16s infinite linear paused;
+  width: 200%;
+}
+.marquee3 p:hover {
+  animation-play-state: running;
+}
+.sections4 {
+  display: flex;
+  gap: 2vw;
+}
+.sections4 > section {
+  width: 50%;
+  /* padding: 1vw; */
+}
+#rectangles {
+  display: flex;
+  flex-wrap: wrap;
+}
+.rect {
+  background-color: cornflowerblue;
+  width: 20%;
+  height: 8vw;
+  transition: all 4s ease;
+}
+.rect:hover {
+  background-color: white;
+  transition: all 0.1s ease;
+}
+.circle {
+  background-color: #eee;
+  width: 10%;
+  height: 4vw;
+  animation: rotate 8s infinite linear;
+  transition: all 4s ease;
+}
+.circle:hover {
+  border-radius: 100%;
+  background-color: cornflowerblue;
+  transition: all 0.5s ease;
+}
+#circles {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  gap: 4vw;
+  justify-content: center;
+  align-items: center;
+}
+#crystal {
+  width: 62.5vw;
+  height: 46.875vw;
+  background-image: url('../images/crystal.jpg');
+  background-size: 62.5vw 562.5vw;
+  animation: crystal 2s infinite steps(1) alternate;
+}
